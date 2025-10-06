@@ -1,0 +1,17 @@
+<?php
+echo "Aaalamu'alaikum!";
+echo "<h1>Welcome Tugas 1</h1>";
+echo "<hr>";
+
+$nama_produk = "Buku PHP untuk Pemula";
+$harga = 120000;
+$diskon = 0.1;
+
+$harga_setelah_diskon = $harga - ($harga * $diskon);
+
+
+echo "<h2>$nama_produk</h2>";
+echo "<p>$harga</p>";
+echo "<p> Harga setelah diskon: <b> Rp $harga_setelah_diskon</b></p>";
+echo "<p>Diskon: " . ($diskon * 100) . "%</p>";
+?>
