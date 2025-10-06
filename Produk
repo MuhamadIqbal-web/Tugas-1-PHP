@@ -1,17 +1,52 @@
-<?php
-echo "Aaalamu'alaikum!";
-echo "<h1>Welcome Tugas 1</h1>";
-echo "<hr>";
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 1 PHP</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            padding: 20px;
+        }
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 400px;
+            margin: auto;
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        p {
+            font-size: 16px;
+        }
+        b {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <?php
+        echo "<h1>Welcome Tugas 1</h1>";
+        echo "<hr>";
 
-$nama_produk = "Buku PHP untuk Pemula";
-$harga = 120000;
-$diskon = 0.1;
+        $nama_produk = "Buku PHP untuk Pemula";
+        $harga = 120000;
+        $diskon = 0.1;
 
-$harga_setelah_diskon = $harga - ($harga * $diskon);
+        $harga_setelah_diskon = $harga - ($harga * $diskon);
 
-
-echo "<h2>$nama_produk</h2>";
-echo "<p>$harga</p>";
-echo "<p> Harga setelah diskon: <b> Rp $harga_setelah_diskon</b></p>";
-echo "<p>Diskon: " . ($diskon * 100) . "%</p>";
-?>
+        echo "<h2>$nama_produk</h2>";
+        echo "<p>Harga Asli: Rp $harga</p>";
+        echo "<p>Harga Setelah Diskon: <b>Rp $harga_setelah_diskon</b></p>";
+        echo "<p>Diskon: " . ($diskon * 100) . "%</p>";
+        ?>
+    </div>
+</body>
+</html>
